@@ -5,8 +5,8 @@ A memory debugger for PyTorch on nvidia gpus. It explains why a cuda job ran out
 ### Usage/Install
 
 ```bash
-pip install vramxray            # pure Python
-pip install "vramxray[native]"  # adds the C++ core
+pip install vramxray            # Python
+pip install "vramxray[native]"  # C++ core
 ```
 
 ```python
